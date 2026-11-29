@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://noor-panel.ddns.net/server/6e06f45b/api/:path*"
+      "destination": "http://noor-panel.ddns.net:25569/server/6e06f45b/api/:path*"
     }
   ],
   "headers": [
