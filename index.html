@@ -1,215 +1,246 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" class="night">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<meta name="theme-color" content="#05060a">
-<title>𝐕𝐀𝐄𝐋𝐌𝐎𝐑𝐄 𝐁𝐎𝐓 | Pair Center</title>
-<style>
-:root{
-  --bg:#030407;--card:#0a0c11;--card2:#0e1118;--line:#242936;
-  --text:#f4f6fb;--muted:#89909f;--accent:#d8b46a;--accent2:#806b42;
-}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;min-height:100%;background:
-radial-gradient(circle at 50% -10%,rgba(216,180,106,.12),transparent 35%),
-radial-gradient(circle at 100% 70%,rgba(72,77,105,.10),transparent 30%),var(--bg);
-color:var(--text);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-body{padding:22px 14px 34px}
-.wrap{width:min(620px,100%);margin:auto}
-.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
-.brandmini{font-size:11px;letter-spacing:2px;color:#747b89}
-.status{font-size:10px;border:1px solid #282d38;border-radius:999px;padding:7px 10px;color:#bfc5d0;background:#080a0f}
-.card{border:1px solid var(--line);border-radius:26px;background:linear-gradient(180deg,rgba(13,16,23,.96),rgba(7,9,13,.97));box-shadow:0 25px 80px rgba(0,0,0,.48);padding:28px 20px}
-.logo{width:96px;height:96px;border-radius:50%;margin:2px auto 20px;display:grid;place-items:center;
-background:#020307;border:1px solid #353a47;box-shadow:0 0 0 8px rgba(255,255,255,.018),0 0 55px rgba(216,180,106,.10)}
-.logo svg{width:48px;height:48px}
-h1{text-align:center;margin:0;font-size:30px;letter-spacing:.5px;font-weight:850}
-.sub{text-align:center;color:#8d95a4;margin:8px 0 20px;font-size:14px}
-.maker{text-align:center;color:#737a88;font-size:11px;line-height:1.8;margin-bottom:20px}
-.maker strong{color:#c7cbd3;font-weight:750}
-.links{display:flex;justify-content:center;gap:10px;margin-bottom:22px}
-.link{width:45px;height:45px;border:1px solid #292e38;border-radius:14px;background:#090b10;display:grid;place-items:center;color:#d8dce4;text-decoration:none;transition:.2s}
-.link:hover{border-color:#555d6c;transform:translateY(-2px)}
-.link svg{width:20px;height:20px;fill:currentColor}
-.tabs{display:grid;grid-template-columns:1fr 1fr;padding:4px;border:1px solid #2a2f39;background:#080a0e;border-radius:16px;margin-bottom:20px}
-.tab{border:0;border-radius:12px;padding:13px 8px;background:transparent;color:#9aa1ae;font-size:14px;font-weight:800;cursor:pointer}
-.tab.active{background:#f0f1f4;color:#08090c}
-.section{display:none}.section.active{display:block}
-.label{display:block;margin:0 0 9px 2px;font-size:12px;color:#b6bbc5;font-weight:700}
-.input{width:100%;height:56px;border:1px solid #2a2f38;border-radius:15px;background:#07090d;color:#fff;padding:0 16px;font-size:16px;outline:none;direction:ltr;text-align:left;transition:.2s}
-.input:focus{border-color:#777f8f;box-shadow:0 0 0 3px rgba(255,255,255,.035)}
-.primary{width:100%;height:56px;margin-top:13px;border:1px solid #dedfe3;border-radius:15px;background:#f1f2f5;color:#050609;font-size:15px;font-weight:900;cursor:pointer}
-.primary:active{transform:scale(.99)}
-.result{margin-top:14px;min-height:68px;border:1px dashed #343a46;border-radius:15px;background:#080a0e;display:grid;place-items:center;padding:12px;text-align:center;color:#858d9b;font-size:13px}
-.result.code{font-size:25px;letter-spacing:5px;font-weight:900;color:#fff;direction:ltr}
-.copy{width:100%;height:52px;margin-top:10px;border:1px solid #303641;border-radius:14px;background:#0b0e14;color:#e8ebf1;font-weight:800;cursor:pointer}
-.qrbox{width:210px;height:210px;margin:4px auto 12px;border:1px solid #303641;border-radius:18px;background:#fff;display:grid;place-items:center;overflow:hidden}
-.qrbox img{width:100%;height:100%;object-fit:contain;display:none}
-.qrplaceholder{color:#15171b;font-weight:900;font-size:12px}
-.note{margin-top:17px;color:#676f7d;font-size:10px;text-align:center;line-height:1.7}
-.footer{padding:18px 4px 0;text-align:center;color:#555c69;font-size:11px}
-.footer b{color:#858b97}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#eef0f4;color:#050609;border-radius:12px;padding:11px 16px;font-size:12px;font-weight:800;transition:.25s;box-shadow:0 12px 40px #0008}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:420px){body{padding:14px 10px 25px}.card{padding:24px 16px;border-radius:22px}h1{font-size:27px}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>𝐕𝐀𝐄𝐋𝐌𝐎𝐑𝐄 𝐁𝐎𝐓 · ثبّت بوتك في دقيقة</title>
+<meta name="description" content="𝐕𝐀𝐄𝐋𝐌𝐎𝐑𝐄 𝐁𝐎𝐓 — ثبّت بوتك الفرعي على واتساب بكود اقتران، بدون QR وبدون تسجيل.">
+<meta name="author" content="𝐕𝐀𝐄𝐋𝐌𝐎𝐑𝐄 𝐁𝐎𝐓">
+<meta name="copyright" content="© 2026 𝐕𝐀𝐄𝐋𝐌𝐎𝐑𝐄 𝐁𝐎𝐓">
+<meta property="og:title" content="𝐕𝐀𝐄𝐋𝐌𝐎𝐑𝐄 𝐁𝐎𝐓">
+<meta name="theme-color" content="#04060f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="/styles.css">
+
 </head>
 <body>
-<div class="wrap">
-  <div class="topbar">
-    <div class="brandmini">VAELMORE SYSTEM</div>
-    <div class="status">ONLINE / SECURE</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-paw" viewBox="0 0 24 24"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol><symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol><symbol id="i-unlock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></symbol><symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol><symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol><symbol id="i-lifebuoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.93 4.93 4.24 4.24M14.83 9.17l4.24-4.24M14.83 14.83l4.24 4.24M9.17 14.83l-4.24 4.24"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.94 14.06 8.5 18.5l-1.44-4.44L2.5 12.6l4.56-1.46L8.5 6.7l1.44 4.44 4.56 1.46z"/><path d="M19 3v4M17 5h4M19 17v4M17 19h4"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol><symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5M21 12H9"/></symbol><symbol id="i-login" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="m10 17 5-5-5-5M15 12H3"/></symbol><symbol id="i-radio" viewBox="0 0 24 24"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5M19.1 4.9C23 8.8 23 15.1 19.1 19"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol><symbol id="i-dots" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="19" r="1.6" fill="currentColor"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-crest" viewBox="0 0 24 24"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10v-6z"/><path d="m8 8.5 4 8 4-8"/></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol><symbol id="i-sword" viewBox="0 0 24 24"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="m13 19 6-6M16 16l4 4M19 21l2-2"/></symbol><symbol id="i-crown" viewBox="0 0 24 24"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></symbol><symbol id="i-castle" viewBox="0 0 24 24"><path d="M22 20v-9H2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2Z"/><path d="M18 11V4H6v7"/><path d="M15 22v-4a3 3 0 0 0-6 0v4"/><path d="M22 11V9M2 11V9M6 4V2M18 4V2M10 4V2M14 4V2"/></symbol><symbol id="i-scroll" viewBox="0 0 24 24"><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></symbol><symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></symbol></defs></svg>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="zebra"></div>
+<div id="intro" aria-hidden="true"><div class="half a"></div><div class="half b"></div><div class="k"><b>VAELMORE</b></div></div>
+
+<header class="top">
+  <div class="brand"><i id="lg"><svg class="ic ic-crest" aria-hidden="true"><use href="#i-crest"/></svg></i>VAELMORE</div>
+  <div class="pill"><i class="dot" id="dot"></i><span id="stT">جارٍ الفحص</span></div>
+  <button class="mbtn" id="theme" aria-label="الوضع الليلي"><svg class="ic ic-moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+</header>
+
+<main id="main-el" class="booting">
+
+<section class="scr" id="s-home">
+  <div class="card center">
+    <div class="av"><span id="av"><svg class="ic ic-crest" aria-hidden="true"><use href="#i-crest"/></svg></span><em><svg class="ic ic-flame" aria-hidden="true"><use href="#i-flame"/></svg></em></div>
+    <h1 class="logo">VAELMORE <b>BOT</b></h1>
+    <p class="bubble">أهلًا! اختر ما تريد: ثبّت بوتك الجديد، أو تحكّم في بوتك الحالي.</p>
   </div>
+  <div class="choice-grid">
+    <button class="choice-card primary" data-go="install"><em><svg class="ic ic-sword" aria-hidden="true"><use href="#i-sword"/></svg></em><b>الحصول على بوت</b><small>ثبّت بوتك في دقيقة · بدون QR</small></button>
+    <button class="choice-card" data-go="login"><em><svg class="ic ic-crown" aria-hidden="true"><use href="#i-crown"/></svg></em><b>التحكم في البوت</b><small>سجّل الدخول إلى لوحة التحكم</small></button>
+  </div>
+  <div class="stats">
+    <div class="stat"><b id="sT">—</b><span>إجمالي البوتات</span></div>
+    <div class="stat"><b id="sC">—</b><span>متصل الآن</span></div>
+    <div class="stat"><b id="sM">—</b><span>الحد الأقصى</span></div>
+  </div>
+  <div class="mq" aria-hidden="true"><div id="mqt"></div></div>
+  <div class="feat">
+    <div class="card"><em style="--c:var(--cy)"><svg class="ic ic-zap" aria-hidden="true"><use href="#i-zap"/></svg></em><h3>تنصيب في دقيقة</h3><p>رقم، كود، ربط. خلاص.</p></div>
+    <div class="card"><em style="--c:var(--ok)"><svg class="ic ic-lock" aria-hidden="true"><use href="#i-lock"/></svg></em><h3>جلسة مستقلة</h3><p>بوتك على رقمك لوحده.</p></div>
+    <div class="card"><em style="--c:var(--mg)"><svg class="ic ic-ban" aria-hidden="true"><use href="#i-ban"/></svg></em><h3>بدون QR</h3><p>كود اقتران من 8 خانات.</p></div>
+    <div class="card"><em style="--c:var(--cy)"><svg class="ic ic-shield" aria-hidden="true"><use href="#i-shield"/></svg></em><h3>وضع خاص</h3><p>خلّي البوت يرد عليك إنت بس.</p></div>
+  </div>
+  <div class="card q"><button aria-expanded="false">الكود مش شغال، أعمل إيه؟</button><div class="a"><p>اتأكد إن الرقم كامل برمز الدولة ومن غير + أو مسافات، وإنك بتدخل الكود في نفس الرقم. لو لسه، اطلب كود جديد بعد دقيقة.</p></div></div>
+  <div class="card q"><button aria-expanded="false">هل البوت ممكن يعرّض رقمي للحظر؟</button><div class="a"><p>ممكن. البوتات غير رسمية، وواتساب ممكن يقيّد الأرقام اللي عليها نشاط زائد أو سبام. استخدمه باعتدال، ويفضّل تستخدم رقم مش أساسي.</p></div></div>
+  <div class="card q"><button aria-expanded="false">هل البوت بيقرأ محادثاتي؟</button><div class="a"><p>البوت بيشتغل كجهاز مرتبط بحسابك، يعني تقنيًا بيستقبل رسائل الحساب زي أي جهاز مرتبط، وبيتعامل مع الأوامر بس. تقدر تفصله في أي وقت من واتساب ← الأجهزة المرتبطة.</p></div></div>
+</section>
 
-  <main class="card">
-    <div class="logo" aria-label="ORACLE">
-      <svg viewBox="0 0 64 64" fill="none">
-        <path d="M32 7c-12.7 0-23 9.2-23 20.5C9 38.7 19.3 48 32 48s23-9.3 23-20.5C55 16.2 44.7 7 32 7Z" stroke="#eee" stroke-width="3"/>
-        <path d="M19 28h26v13H19zM25 22v6M32 18v10M39 22v6" stroke="#eee" stroke-width="3" stroke-linecap="round"/>
-        <circle cx="27" cy="34" r="2" fill="#eee"/><circle cx="37" cy="34" r="2" fill="#eee"/>
-        <path d="M28 39h8" stroke="#eee" stroke-width="2.5" stroke-linecap="round"/>
-      </svg>
-    </div>
-
-    <h1>𝐕𝐀𝐄𝐋𝐌𝐎𝐑𝐄 𝐁𝐎𝐓</h1>
-    <div class="sub">Link your WhatsApp device</div>
-    <div class="maker">
-      تم صنعه بواسطة <strong>𝐋𝐨𝐫𝐝 𝐄𝐒𝐂𝐀𝐍𝛩𝐑</strong><br>
-      <strong>𝐓𝐇𝐄 𝐋𝐎𝐑𝐃𝐒</strong> · VAELMORE DEVELOPMENT TEAM
-    </div>
-
-    <div class="links">
-      <a class="link" href="https://github.com/escnr1/" target="_blank" rel="noopener" title="GitHub">
-        <svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.66.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.2.66.79.55A11.5 11.5 0 0 0 23.5 12c0-6.34-5.15-11.5-11.5-11.5Z"/></svg>
-      </a>
-      <a class="link" href="https://t.me/E_S_C_A_10" target="_blank" rel="noopener" title="Telegram">
-        <svg viewBox="0 0 24 24"><path d="M21.9 3.6 2.7 11.1c-1.1.44-1.1 1.06-.2 1.34l4.9 1.53 1.9 5.9c.24.66.42.93.86.93.34 0 .49-.15.68-.34l2.02-1.96 4.2 3.1c.77.43 1.33.2 1.53-.72l2.76-13.1c.29-1.13-.42-1.65-1.35-1.18Zm-11 10.3-.4 4.02-1.95-6.1 9.4-5.9c.39-.24.75-.1.46.17Z"/></svg>
-      </a>
-      <a class="link" href="https://wa.me/79312265574" target="_blank" rel="noopener" title="WhatsApp">
-        <svg viewBox="0 0 24 24"><path d="M12 .5C5.7.5.6 5.6.6 11.9c0 2.1.55 4.06 1.5 5.76L.5 23.5l6-1.55a11.3 11.3 0 0 0 5.5 1.4c6.3 0 11.4-5.1 11.4-11.4S18.3.5 12 .5Zm0 20.7c-1.85 0-3.58-.52-5.05-1.42l-.36-.22-3.56.93.95-3.47-.24-.36a9.3 9.3 0 0 1-1.45-5c0-5.15 4.2-9.35 9.35-9.35s9.35 4.2 9.35 9.35-4.2 9.35-9.35 9.35Zm5.1-6.98c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.72.91-.88 1.1-.16.19-.32.21-.6.07-.28-.14-1.17-.43-2.22-1.37-.82-.73-1.37-1.63-1.53-1.9-.16-.28-.02-.43.12-.57.12-.12.28-.32.42-.48.14-.16.19-.28.28-.46.1-.19.05-.35-.02-.49-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.48-.63-.49h-.54c-.19 0-.49.07-.75.35-.26.28-.98.96-.98 2.34s1 2.71 1.14 2.9c.14.19 1.97 3 4.78 4.2.67.29 1.19.46 1.6.59.67.21 1.28.18 1.76.11.54-.08 1.65-.67 1.88-1.32.23-.65.23-1.2.16-1.32-.07-.12-.26-.19-.54-.33Z"/></svg>
-      </a>
-      <a class="link" href="https://youtube.com/@escanor_soft-1?si=NQXfvUay8ZvzBBzB" target="_blank" rel="noopener" title="YouTube">
-        <svg viewBox="0 0 24 24"><path d="M23.5 6.2s-.23-1.64-.94-2.36c-.9-.94-1.9-.94-2.36-1C17.03 2.5 12 2.5 12 2.5h-.01s-5.03 0-8.2.34c-.46.06-1.46.06-2.36 1-.71.72-.94 2.36-.94 2.36S.2 8.1.2 10v1.98c0 1.9.29 3.8.29 3.8s.23 1.64.94 2.36c.9.94 2.08.91 2.6 1.01C6 19.4 12 19.5 12 19.5s5.04-.01 8.2-.35c.46-.06 1.46-.06 2.36-1 .71-.72.94-2.36.94-2.36s.29-1.9.29-3.8V10c0-1.9-.29-3.8-.29-3.8ZM9.55 14.1V7.9l6.27 3.1-6.27 3.1Z"/></svg>
-      </a>
-    </div>
-
-    <div class="tabs">
-      <button class="tab active" data-tab="pair">Pair Code</button>
-      <button class="tab" data-tab="qr">QR Code</button>
-    </div>
-
-    <section class="section active" id="pair">
-      <label class="label">Enter your WhatsApp number with country code</label>
-      <input id="phone" class="input" inputmode="tel" autocomplete="tel" placeholder="+201xxxxxxxxx">
-      <button id="generate" class="primary">Generate Pair Code</button>
-      <div id="pairResult" class="result">Your pair code will appear here</div>
-      <button id="copy" class="copy">Copy Code</button>
-      <div class="note">واجهة جاهزة للربط مع API الخاص بالبوت. ضع رابط الـAPI في المتغير الموجود أسفل الملف.</div>
-    </section>
-
-    <section class="section" id="qr">
-      <div class="qrbox">
-        <img id="qrImage" alt="QR Code">
-        <div id="qrPlaceholder" class="qrplaceholder">QR CODE WILL APPEAR HERE</div>
+<section class="scr" id="s-install" hidden>
+  <div class="card center" id="inst">
+    <ol class="stepper" id="stp"><li class="on"><i>1</i>الرقم</li><li><i>2</i>الكود</li><li><i>3</i>الربط</li></ol>
+    <div id="p1" style="margin-top:20px">
+      <label class="l" for="num">رقم واتساب مع رمز الدولة</label>
+      <div class="phone" id="ph"><span class="pre">+</span><input id="num" type="tel" inputmode="numeric" enterkeyhint="go" maxlength="24" placeholder="201234567890" autocomplete="tel" dir="ltr"><span class="cnt" id="cnt">0/15</span></div>
+      <p class="cty" id="cty"></p>
+      <div class="chips">
+        <button class="chip" data-c="20"><b class="cc">EG</b> +20</button><button class="chip" data-c="966"><b class="cc">SA</b> +966</button><button class="chip" data-c="971"><b class="cc">AE</b> +971</button><button class="chip" data-c="965"><b class="cc">KW</b> +965</button><button class="chip" data-c="962"><b class="cc">JO</b> +962</button>
       </div>
-      <button id="qrGenerate" class="primary">Generate QR Code</button>
-      <div class="note">يمكن ربط زر QR بنفس خدمة البوت عند تجهيز endpoint الخاص بك.</div>
-    </section>
-  </main>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" id="go">ثبّت بوتك الآن</button>
+    </div>
+    <div id="p2" hidden style="margin-top:20px">
+      <p class="hint">كود الرقم <b dir="ltr" id="tn"></b></p>
+      <div class="cells" id="cells" aria-live="polite"></div>
+      <p class="timer" id="tm">ينتهي الكود خلال <b id="left">3:00</b></p>
+      <button class="btn g" id="copy"><svg class="ic ti ic-clipboard" aria-hidden="true"><use href="#i-clipboard"/></svg>نسخ الكود</button>
+      <p class="hint" style="margin-top:14px">واتساب <svg class="ic ti ic-chevron-left" aria-hidden="true"><use href="#i-chevron-left"/></svg> الأجهزة المرتبطة <svg class="ic ti ic-chevron-left" aria-hidden="true"><use href="#i-chevron-left"/></svg> ربط جهاز <svg class="ic ti ic-chevron-left" aria-hidden="true"><use href="#i-chevron-left"/></svg> «الربط برقم الهاتف بدلًا من ذلك»، وأدخل الكود.</p>
+      <div class="wait"><i></i><span>في انتظار الربط من واتساب…</span></div>
+      <button class="btn g" id="again">كود جديد / رقم آخر</button>
+    </div>
+    <div id="p3" hidden style="margin-top:20px">
+      <div class="ok-mark"><svg class="ic ic-check" aria-hidden="true"><use href="#i-check"/></svg></div>
+      <h2 class="t">تم التنصيب بنجاح</h2>
+      <p class="hint">بوتك متصل وجاهز يشتغل في جروباتك.</p>
+      <button class="btn" id="more">تنصيب رقم آخر</button>
+    </div>
+  </div>
+  <div class="card center"><button class="btn g" data-go="home" style="margin-top:0"><svg class="ic ti ic-arrow-right" aria-hidden="true"><use href="#i-arrow-right"/></svg>العودة للرئيسية</button></div>
+</section>
 
-  <div class="footer">© 2026 <b>𝐎𝐑𝐀𝐂𝐋𝐄 𝐁𝐎𝐓</b> · Built by <b>𝐋𝐨𝐫𝐝 𝐄𝐒𝐂𝐀𝐍𝛩𝐑</b> · <b>𝐓𝐇𝐄 𝐋𝐎𝐑𝐃𝐒</b></div>
+<section class="scr" id="s-bots" hidden>
+  <div class="sec"><h2>LIVE BOTS</h2><button class="btn g" id="rf" style="width:auto;margin:0;padding:8px 16px"><svg class="ic ti ic-refresh" aria-hidden="true"><use href="#i-refresh"/></svg>تحديث</button></div>
+  <p class="hint" id="bsum"></p>
+  <input class="in" id="bq" type="search" inputmode="numeric" placeholder="ابحث بآخر أرقام…" autocomplete="off">
+  <div id="bl" style="display:grid;gap:14px"></div>
+</section>
+
+<section class="scr" id="s-guide" hidden>
+  <div class="sec"><h2>GUIDE</h2><span class="hint" id="gn"></span></div>
+  <div class="card center">
+    <div class="gprog"><i id="gb"></i></div>
+    <div class="gbig" id="ge"></div>
+    <h2 class="t" id="gt"></h2>
+    <p class="hint" id="gd"></p>
+  </div>
+  <div class="gnav"><button class="btn g" id="gp">السابق</button><button class="btn" id="gx">التالي</button></div>
+</section>
+
+<section class="scr" id="s-help" hidden>
+  <div class="sec"><h2>CONTACT</h2></div>
+  <a class="card lnk" id="l-ch" target="_blank" rel="noopener noreferrer"><em><svg class="ic ic-megaphone" aria-hidden="true"><use href="#i-megaphone"/></svg></em><div><b>قناة الواتساب</b><small>آخر التحديثات والإعلانات</small></div></a>
+  <a class="card lnk" id="l-sp" target="_blank" rel="noopener noreferrer"><em><svg class="ic ic-lifebuoy" aria-hidden="true"><use href="#i-lifebuoy"/></svg></em><div><b>الجروب الأساسي</b><small>اسأل واحصل على مساعدة</small></div></a>
+  <button class="card lnk" id="share" type="button"><em><svg class="ic ic-link" aria-hidden="true"><use href="#i-link"/></svg></em><div><b>شارك الموقع</b><small>انسخ الرابط أو ابعته</small></div></button>
+  <div class="card"><h2 class="t">قواعد الاستخدام</h2><ul class="rules"><li>استخدم رقمك الشخصي فقط.</li><li>ممنوع الإزعاج والرسائل الجماعية.</li><li>للمطور حق إيقاف أي بوت مخالف.</li><li>حسابك على واتساب مسؤوليتك.</li></ul></div>
+</section>
+
+<section class="scr" id="s-login" hidden>
+  <div class="card center"><div class="auth-icon"><svg class="ic ic-lock" aria-hidden="true"><use href="#i-lock"/></svg></div><h2 class="t">تسجيل الدخول</h2><p class="hint">ادخل بيانات حسابك للتحكم في بوتك</p></div>
+  <div class="card">
+    <label class="l" for="login-phone">رقم الواتساب</label>
+    <div class="phone"><span class="pre">+</span><input id="login-phone" type="tel" inputmode="numeric" maxlength="24" placeholder="201234567890" autocomplete="username" dir="ltr"><span class="cnt" id="login-cnt">0/15</span></div>
+    <label class="l" for="login-pass" style="margin-top:14px">كلمة المرور</label>
+    <input class="in" id="login-pass" type="password" placeholder="••••••••" autocomplete="current-password" style="text-align:left;direction:ltr">
+    <p class="err" id="login-err" role="alert"></p>
+    <button class="btn" id="login-btn">تسجيل الدخول</button>
+    <div class="link-row"><button class="link-btn" id="login-to-signup">إنشاء حساب جديد</button><span class="dot-sep">•</span><button class="link-btn" id="login-to-reset">نسيت كلمة المرور؟</button></div>
+  </div>
+  <div class="card center"><button class="btn g" data-go="home" style="margin-top:0"><svg class="ic ti ic-arrow-right" aria-hidden="true"><use href="#i-arrow-right"/></svg>العودة للرئيسية</button></div>
+</section>
+
+<section class="scr" id="s-signup" hidden>
+  <div class="card center"><div class="auth-icon"><svg class="ic ic-gem" aria-hidden="true"><use href="#i-gem"/></svg></div><h2 class="t">إنشاء حساب جديد</h2><p class="hint">رقمك يجب أن يكون مثبّتًا في النظام</p></div>
+  <div class="card">
+    <label class="l" for="signup-phone">رقم الواتساب</label>
+    <div class="phone"><span class="pre">+</span><input id="signup-phone" type="tel" inputmode="numeric" maxlength="24" placeholder="201234567890" autocomplete="tel" dir="ltr"><span class="cnt" id="signup-cnt">0/15</span></div>
+    <label class="l" for="signup-pass" style="margin-top:14px">كلمة المرور</label>
+    <input class="in" id="signup-pass" type="password" placeholder="8 أحرف على الأقل · حرف + رقم" autocomplete="new-password" style="text-align:left;direction:ltr">
+    <p class="err" id="signup-err" role="alert"></p>
+    <button class="btn" id="signup-btn">إنشاء الحساب</button>
+    <div class="link-row"><button class="link-btn" id="signup-to-login">لديك حساب بالفعل؟ تسجيل الدخول</button></div>
+  </div>
+</section>
+
+<section class="scr" id="s-signup-verify" hidden>
+  <div class="card center"><button class="backbtn" data-back="signup" aria-label="رجوع"><svg class="ic ic-arrow-right" aria-hidden="true"><use href="#i-arrow-right"/></svg></button><div class="auth-icon"><svg class="ic ic-phone" aria-hidden="true"><use href="#i-phone"/></svg></div><h2 class="t">تأكيد رقم الواتساب</h2><p class="hint">أرسلنا رمزًا من 6 أرقام إلى <b dir="ltr" id="sv-phone"></b></p></div>
+  <div class="card">
+    <label class="l" for="sv-code">رمز التحقق</label>
+    <input class="in otp-input" id="sv-code" type="text" inputmode="numeric" maxlength="6" placeholder="000000" autocomplete="one-time-code" dir="ltr">
+    <p class="timer" id="sv-timer" style="margin-top:10px">صالح لمدة <b id="sv-left">2:00</b></p>
+    <p class="err" id="sv-err" role="alert"></p>
+    <button class="btn" id="sv-btn">تأكيد الرمز</button>
+    <button class="btn g" id="sv-resend">إعادة إرسال الرمز</button>
+    <div class="link-row"><button class="link-btn" id="sv-back">تغيير الرقم</button></div>
+  </div>
+</section>
+
+<section class="scr" id="s-reset" hidden>
+  <div class="card center"><div class="auth-icon"><svg class="ic ic-key" aria-hidden="true"><use href="#i-key"/></svg></div><h2 class="t">استعادة كلمة المرور</h2><p class="hint">أدخل رقمك لاستلام رمز التحقق عبر واتساب</p></div>
+  <div class="card">
+    <label class="l" for="reset-phone">رقم الواتساب</label>
+    <div class="phone"><span class="pre">+</span><input id="reset-phone" type="tel" inputmode="numeric" maxlength="24" placeholder="201234567890" autocomplete="tel" dir="ltr"><span class="cnt" id="reset-cnt">0/15</span></div>
+    <p class="err" id="reset-err" role="alert"></p>
+    <button class="btn" id="reset-btn">إرسال رمز التحقق</button>
+    <div class="link-row"><button class="link-btn" id="reset-to-login"><svg class="ic ti ic-arrow-right" aria-hidden="true"><use href="#i-arrow-right"/></svg>العودة لتسجيل الدخول</button></div>
+  </div>
+</section>
+
+<section class="scr" id="s-reset-verify" hidden>
+  <div class="card center"><button class="backbtn" data-back="reset" aria-label="رجوع"><svg class="ic ic-arrow-right" aria-hidden="true"><use href="#i-arrow-right"/></svg></button><div class="auth-icon"><svg class="ic ic-phone" aria-hidden="true"><use href="#i-phone"/></svg></div><h2 class="t">تأكيد رمز الاستعادة</h2><p class="hint">أرسلنا رمزًا من 6 أرقام إلى <b dir="ltr" id="rv-phone"></b></p></div>
+  <div class="card">
+    <label class="l" for="rv-code">رمز التحقق</label>
+    <input class="in otp-input" id="rv-code" type="text" inputmode="numeric" maxlength="6" placeholder="000000" autocomplete="one-time-code" dir="ltr">
+    <p class="timer" id="rv-timer" style="margin-top:10px">صالح لمدة <b id="rv-left">2:00</b></p>
+    <p class="err" id="rv-err" role="alert"></p>
+    <button class="btn" id="rv-btn">تأكيد الرمز</button>
+    <button class="btn g" id="rv-resend">إعادة إرسال الرمز</button>
+    <div class="link-row"><button class="link-btn" data-back="reset" type="button"><svg class="ic ti ic-arrow-right" aria-hidden="true"><use href="#i-arrow-right"/></svg>تغيير الرقم</button></div>
+  </div>
+</section>
+
+<section class="scr" id="s-reset-choose" hidden>
+  <div class="card center"><button class="backbtn" data-back="reset" aria-label="رجوع"><svg class="ic ic-arrow-right" aria-hidden="true"><use href="#i-arrow-right"/></svg></button><div class="ok-mark"><svg class="ic ic-check" aria-hidden="true"><use href="#i-check"/></svg></div><h2 class="t">تم التحقق بنجاح</h2><p class="hint">اختر ما تريد فعله الآن</p></div>
+  <div class="choice-grid">
+    <button class="choice-card primary" id="rc-login"><em><svg class="ic ic-login" aria-hidden="true"><use href="#i-login"/></svg></em><b>الدخول</b><small>تسجيل دخول مباشر</small></button>
+    <button class="choice-card" id="rc-password"><em><svg class="ic ic-lock" aria-hidden="true"><use href="#i-lock"/></svg></em><b>كلمة مرور جديدة</b><small>تعيين كلمة مرور جديدة</small></button>
+  </div>
+</section>
+
+<section class="scr" id="s-reset-password" hidden>
+  <div class="card center"><button class="backbtn" data-back="reset-choose" aria-label="رجوع"><svg class="ic ic-arrow-right" aria-hidden="true"><use href="#i-arrow-right"/></svg></button><div class="auth-icon"><svg class="ic ic-lock" aria-hidden="true"><use href="#i-lock"/></svg></div><h2 class="t">كلمة مرور جديدة</h2><p class="hint">اختر كلمة مرور مختلفة عن الحالية</p></div>
+  <div class="card">
+    <label class="l" for="rp-pass">كلمة المرور الجديدة</label>
+    <input class="in" id="rp-pass" type="password" placeholder="8 أحرف على الأقل · حرف + رقم" autocomplete="new-password" style="text-align:left;direction:ltr">
+    <label class="l" for="rp-pass2" style="margin-top:14px">تأكيد كلمة المرور</label>
+    <input class="in" id="rp-pass2" type="password" placeholder="أعد إدخال كلمة المرور" autocomplete="new-password" style="text-align:left;direction:ltr">
+    <p class="err" id="rp-err" role="alert"></p>
+    <button class="btn" id="rp-btn">حفظ كلمة المرور</button>
+  </div>
+</section>
+
+<section class="scr" id="s-dashboard" hidden>
+  <div class="sec"><h2>DASHBOARD</h2><button class="btn g" id="dash-logout" style="width:auto;margin:0;padding:8px 16px"><svg class="ic ti ic-logout" aria-hidden="true"><use href="#i-logout"/></svg>خروج</button></div>
+  <div class="card dash-hero">
+    <div class="dash-avatar" id="dash-avatar"><svg class="ic ic-crest" aria-hidden="true"><use href="#i-crest"/></svg></div>
+    <div class="dash-info">
+      <h2 class="t" id="dash-name">—</h2>
+      <p class="hint" id="dash-phone">—</p>
+      <span class="live" id="dash-status">—</span>
+    </div>
+  </div>
+  <div class="card idc">
+    <div class="idc-top"><span>BOT ID</span><span id="dash-upd">—</span></div>
+    <div class="idc-grid">
+      <div class="tile"><i><svg class="ic ic-phone" aria-hidden="true"><use href="#i-phone"/></svg></i><small>رقم الواتساب</small><b id="dash-row-phone" dir="ltr">—</b></div>
+      <div class="tile"><i><svg class="ic ic-radio" aria-hidden="true"><use href="#i-radio"/></svg></i><small>حالة الاتصال</small><b id="dash-row-status">—</b></div>
+      <div class="tile"><i><svg class="ic ic-message" aria-hidden="true"><use href="#i-message"/></svg></i><small>عدد الرسائل</small><b id="dash-row-msgs">—</b></div>
+      <div class="tile"><i><svg class="ic ic-calendar" aria-hidden="true"><use href="#i-calendar"/></svg></i><small>تاريخ التسجيل</small><b id="dash-row-reg">—</b></div>
+      <div class="tile wide"><i><svg class="ic ic-clock" aria-hidden="true"><use href="#i-clock"/></svg></i><small>آخر ظهور</small><b id="dash-row-seen">—</b><em id="dash-row-ago"></em></div>
+    </div>
+    <div class="idc-actions">
+      <button class="btn state-btn" id="btn-sleep" type="button" data-state="off" data-busy="false"><svg class="ic ti ic-moon" aria-hidden="true"><use href="#i-moon"/></svg>نام</button>
+      <button class="btn state-btn" id="btn-private" type="button" data-state="off" data-busy="false"><svg class="ic ti ic-unlock" aria-hidden="true"><use href="#i-unlock"/></svg>تشغيل الخاص</button>
+    </div>
+  </div>
+  <div class="card center"><p class="hint">أقسام إضافية (المجموعات، الإعدادات، الإحصاءات) ستُضاف قريبًا.</p></div>
+</section>
+
+<footer><span class="cp">© 2026 <bdi dir="ltr"><b>𝐕𝐀𝐄𝐋𝐌𝐎𝐑𝐄 𝐁𝐎𝐓</b></bdi></span><span class="rr">جميع الحقوق محفوظة</span></footer>
+</main>
+
+<nav class="dock" id="dock" aria-label="التنقل">
+  <button data-go="home"><span><svg class="ic ic-castle" aria-hidden="true"><use href="#i-castle"/></svg></span>الرئيسية</button>
+  <button data-go="bots"><span><svg class="ic ic-bot" aria-hidden="true"><use href="#i-bot"/></svg></span>البوتات</button>
+  <button data-go="guide"><span><svg class="ic ic-scroll" aria-hidden="true"><use href="#i-scroll"/></svg></span>الدليل</button>
+  <button data-go="help"><span><svg class="ic ic-message" aria-hidden="true"><use href="#i-message"/></svg></span>تواصل</button>
+</nav>
+<div class="toast" id="toast" role="status"></div>
+
+<div class="modal-backdrop" id="modal-backdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <h2 id="modal-title"></h2><p id="modal-body"></p><div class="modal-btns" id="modal-btns"></div>
+  </div>
 </div>
-<div class="toast" id="toast">Copied</div>
-
-<script src="config.js"></script>
-<script>
-// رابط الـ API بييجي من config.js — لو الموقع والـ API شغالين في نفس المكان
-// (زي دلوقتي) هيشتغل برضه حتى لو الرابط فاضي، لأنه هيستخدم نفس الدومين.
-const API_BASE = (window.ORACLE_API_URL || "").replace(/\/+$/, "");
-const $ = s => document.querySelector(s);
-const tabs = document.querySelectorAll(".tab");
-const sections = document.querySelectorAll(".section");
-
-tabs.forEach(tab=>{
-  tab.addEventListener("click",()=>{
-    tabs.forEach(x=>x.classList.remove("active"));
-    sections.forEach(x=>x.classList.remove("active"));
-    tab.classList.add("active");
-    $("#"+tab.dataset.tab).classList.add("active");
-  });
-});
-
-function toast(text){
-  const t=$("#toast"); t.textContent=text; t.classList.add("show");
-  setTimeout(()=>t.classList.remove("show"),1500);
-}
-
-$("#generate").addEventListener("click", async ()=>{
-  const phone=$("#phone").value.trim().replace(/[^\d+]/g,"");
-  if(!phone){ $("#pairResult").textContent="Enter a valid WhatsApp number"; return; }
-
-  $("#generate").disabled=true;
-  $("#generate").textContent="Generating...";
-  $("#pairResult").className="result";
-  $("#pairResult").textContent="Contacting ORACLE server...";
-
-  try{
-    const r=await fetch(API_BASE+"/pair?number="+encodeURIComponent(phone), {
-      headers: { "ngrok-skip-browser-warning": "true" }
-    });
-    const data=await r.json();
-    const code=data.code || data.pairCode || data.pair_code;
-    if(!data.success || !code) throw new Error(data.error || "NO_CODE");
-    $("#pairResult").className="result code";
-    $("#pairResult").textContent=code;
-  }catch(e){
-    $("#pairResult").className="result";
-    $("#pairResult").textContent = e.message || "Unable to generate pair code";
-  }finally{
-    $("#generate").disabled=false;
-    $("#generate").textContent="Generate Pair Code";
-  }
-});
-
-$("#copy").addEventListener("click", async ()=>{
-  const text=$("#pairResult").textContent.trim();
-  if(!text || text.includes("will appear") || text.includes("configured") || text.includes("Unable")){
-    toast("No code to copy"); return;
-  }
-  try{await navigator.clipboard.writeText(text);toast("Code copied");}
-  catch{toast("Copy unavailable");}
-});
-
-$("#qrGenerate").addEventListener("click", async ()=>{
-  const btn=$("#qrGenerate");
-  const img=$("#qrImage");
-  const ph=$("#qrPlaceholder");
-
-  btn.disabled=true;
-  btn.textContent="Generating...";
-  img.style.display="none";
-  ph.style.display="grid";
-  ph.textContent="Contacting ORACLE server...";
-
-  try{
-    const r=await fetch(API_BASE+"/qr", {
-      headers: { "ngrok-skip-browser-warning": "true" }
-    });
-    const data=await r.json();
-    if(!data.success || !data.qr) throw new Error(data.error || "NO_QR");
-    img.src=data.qr;
-    img.style.display="block";
-    ph.style.display="none";
-  }catch(e){
-    ph.textContent = e.message || "Unable to generate QR code";
-    ph.style.display="grid";
-  }finally{
-    btn.disabled=false;
-    btn.textContent="Generate QR Code";
-  }
-});
-
-</script>
+<script src="/app.js" defer></script>
 </body>
 </html>
